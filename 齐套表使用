@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>齐套表使用 - 自动脚本提醒邮件应用</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #3498db, #2ecc71, #3498db);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        h1 i {
+            color: #3498db;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+            margin-bottom: 25px;
+        }
+        
+        .app-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .description {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .description h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .description p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+        
+        .features {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .features h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #2ecc71;
+        }
+        
+        .feature-list {
+            list-style-type: none;
+        }
+        
+        .feature-list li {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .feature-list li i {
+            position: absolute;
+            left: 0;
+            top: 5px;
+            color: #2ecc71;
+        }
+        
+        .cta {
+            text-align: center;
+            padding: 40px 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+        
+        .cta h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #3498db;
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+        
+        .btn:hover {
+            background: #2980b9;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(52, 152, 219, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .app-info {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-table"></i> 齐套表使用</h1>
+            <p class="tagline">智能自动化，让齐套表管理更高效</p>
+        </header>
+        
+        <div class="app-info">
+            <div class="description">
+                <h2><i class="fas fa-info-circle"></i> 应用介绍</h2>
+                <p>齐套表使用是一款专门为齐套表管理设计的自动脚本提醒邮件应用。它能够自动化处理齐套表数据，并通过邮件系统及时发送提醒通知。</p>
+                <p>通过智能脚本，本应用可以大大减少人工处理齐套表的时间，提高工作效率，并降低因人为疏忽导致的错误率。</p>
+                <p>无论您是企业管理人员、项目协调员还是生产计划员，齐套表使用都能为您提供便捷、高效的齐套表管理解决方案。</p>
+            </div>
+            
+            <div class="features">
+                <h2><i class="fas fa-star"></i> 主要功能</h2>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> 自动化齐套表数据处理</li>
+                    <li><i class="fas fa-check"></i> 智能邮件提醒系统</li>
+                    <li><i class="fas fa-check"></i> 自定义提醒规则设置</li>
+                    <li><i class="fas fa-check"></i> 多格式数据导入支持</li>
+                    <li><i class="fas fa-check"></i> 实时状态监控与报告</li>
+                    <li><i class="fas fa-check"></i> 安全可靠的数据保护</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="cta">
+            <h2>立即体验智能齐套表管理</h2>
+            <p>简化您的工作流程，提高工作效率</p>
+            <a href="#" class="btn">开始使用</a>
+        </div>
+        
+        <footer>
+            <p>© 2023 齐套表使用 - 自动脚本提醒邮件应用 | 保留所有权利</p>
+        </footer>
+    </div>
+</body>
+</html>
